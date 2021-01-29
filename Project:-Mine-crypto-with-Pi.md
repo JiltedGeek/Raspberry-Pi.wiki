@@ -41,4 +41,4 @@ Once you have done the wallet and the miningpool thingy, you are clear to mine s
 
 Oh and if you become a miljonair with this great tutorial, email me for my bankaccount number. Thank you.
 
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/VZENbvf" data-context="false" ><a href="//imgur.com/a/VZENbvf"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](https://i.imgur.com/cdUztuW.png)
