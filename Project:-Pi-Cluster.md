@@ -96,7 +96,7 @@ No adding the GPG key to the Pi's:
 
 `sudo apt install kubeadm kubectl kubelet`
 
-# THE NEXT STEPS WE ONLY DO ON THE MASTER!
+# THE NEXT STEPS WE ONLY DO ON THE MASTER NODE
 
 `sudo kubeadm init --pod-network-cidr=10.244.0.0/16`
 
