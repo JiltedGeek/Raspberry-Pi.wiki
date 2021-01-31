@@ -41,7 +41,7 @@ _pi-worker03   192.168.1.178_
 
 **Continue with these commands:**
 
-`sudo apt update && sudo apt dist-upgrade`
+`sudo apt update && sudo apt dist-upgrade -y`
 
 `sudo reboot`
 
