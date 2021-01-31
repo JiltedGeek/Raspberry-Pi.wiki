@@ -18,9 +18,13 @@ And create a new password by following the instructions on screen during first l
 My Pi's are configured like this at the end:
 
 _pi-master     192.168.1.175_
+
 _pi worker01   192.168.1.176_
+
 _pi-worker02   192.168.1.177_
+
 _pi-worker03   192.168.1.178_
+
 
 
 `sudo nano /etc/hosts`
