@@ -1,4 +1,4 @@
-`sudo apt update`
+`sudo apt update && apt upgrade -y`
 
 `sudo apt install software-properties-common`
 
