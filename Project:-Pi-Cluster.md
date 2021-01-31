@@ -2,6 +2,8 @@ Building a Kubernetes cluster on Ubuntu 20.04.1 with four **Raspberry Pi 4 8GB**
 Make sure you create 4 MicroSD cards with Ubuntu Server 20.04.1 LTS and you boot all the Pi's with that.
 ssh is enabled by default (if you use the image RaspberryPi.org provides). However it may take 2 minutes before Ubuntu lets you in.
 
+# THE FOLLOWING STEPS WE DO ON ALL NODES
+
 from a terminal ssh into each Pi.
 
 `ssh ubuntu@192.168.1.175 (use your own IP address here)`
