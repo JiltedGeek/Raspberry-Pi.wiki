@@ -39,6 +39,8 @@ _pi-worker03   192.168.1.178_
 
 `cgroup_enable=cpuset cgroup_enable=memory cgroup_memory=1 swapaccount=1`
 
+**Continue with these commands:**
+
 `sudo apt update && sudo apt dist-upgrade`
 
 `sudo reboot`
