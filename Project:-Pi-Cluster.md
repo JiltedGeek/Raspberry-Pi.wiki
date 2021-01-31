@@ -57,14 +57,14 @@ _pi-worker03   192.168.1.178_
 
 `sudo nano /etc/docker/daemon.json`
 
-`{`
-   `"exec-opts": ["native.cgroupdriver=systemd"],`
-   `"log-driver": "json-file",`
-   `"log-opts": {`
-     `"max-size": "100m"`
-   `},`
-   `"storage-driver": "overlay2"`
- `}`
+{
+   "exec-opts": ["native.cgroupdriver=systemd"],
+   "log-driver": "json-file",
+   "log-opts": {
+     "max-size": "100m"
+   },
+   "storage-driver": "overlay2"
+}
 
 `sudo nano /etc/sysctl.conf`
 
