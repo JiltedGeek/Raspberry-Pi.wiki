@@ -1,4 +1,4 @@
-Building a Kubernetes cluster on Ubuntu 20.04 with four **Raspberry Pi 4 8GB** (I tried this with 4 RPI model 3B (non plus), but they do not have enough memory, so don't bother ;) ).
+Building a Kubernetes cluster on Ubuntu 20.04.1 with four **Raspberry Pi 4 8GB** (I tried this with 4 RPI model 3B (non plus), but they do not have enough memory, so don't bother ;) ).
 Make sure you create 4 MicroSD cards with Ubuntu Server 20.04.1 LTS and you boot all the Pi's with that.
 ssh is enabled by default (if you use the image RaspberryPi.org provides). However it may take 2 minutes before Ubuntu lets you in.
 
