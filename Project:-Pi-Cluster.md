@@ -102,6 +102,6 @@ No adding the GPG key to the Pi's:
 
 `sudo kubeadm init --pod-network-cidr=10.244.0.0/16`
 
-Now you will get output that will include the join command, but don't join nodes yet. Copy the output into a text file on your adminstration machine for later.
+Now you will get output that will include the join command, but don not join nodes just yet. Copy the output into a text file on your adminstration machine for later.
 
 
