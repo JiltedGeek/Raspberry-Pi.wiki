@@ -1,7 +1,5 @@
 Building a Kubernetes cluster on Ubuntu 20.04 with four Raspberry Pi 4 8GB.
-
 Make sure you create 4 MicroSD cards with Ubuntu Server 20.04.1 LTS and you boot all the Pi's with that.
-
 ssh is enabled by default (if you use the image RaspberryPi.org provides). However it may take 2 minutes before Ubuntu lets you in.
 
 from a terminal ssh into each Pi.
@@ -14,7 +12,6 @@ username: **ubuntu**
 password: **ubuntu**
 
 And create a new password by following the instructions on screen during first logon
-
 My Pi's are configured like this at the end:
 
 _pi-master     192.168.1.175_
@@ -26,6 +23,7 @@ _pi-worker02   192.168.1.177_
 _pi-worker03   192.168.1.178_
 
 
+**Setup your hostnames as follows:**
 
 `sudo nano /etc/hosts`
 
@@ -35,20 +33,66 @@ _pi-worker03   192.168.1.178_
 
 `sudo nano /boot/firmware/cmdline.txt`
 
-add the text: 
+**add the text: **
+
 `cgroup_enable=cpuset cgroup_enable=memory cgroup_memory=1 swapaccount=1`
 
 `sudo apt update && sudo apt dist-upgrade`
 
 `sudo reboot`
 
-sudo adduser pi
+`sudo adduser pi`
 
-usermod -aG sudo pi
+`sudo usermod -aG sudo pi`
 
-Install Docker
+**Install Docker:**
 
-curl -sSL get.docker.com | sh
+`sudo curl -sSL get.docker.com | sh`
 
-sudo usermod -aG docker pi
+`sudo usermod -aG docker pi`
+
+`sudo nano /etc/docker/daemon.json`
+
+`{`
+   `"exec-opts": ["native.cgroupdriver=systemd"],`
+   `"log-driver": "json-file",`
+   `"log-opts": {`
+     `"max-size": "100m"`
+   `},`
+   `"storage-driver": "overlay2"`
+ `}`
+
+`sudo nano /etc/sysctl.conf`
+
+remove the # from line to unmark it: #net.ipv4.ip_forward=1 
+
+`sudo reboot now`
+
+**ssh back in, but now use the user id:** pi
+
+**Test that Docker is working with the following command:**
+
+`systemctl status docker`
+
+`docker run hello-world`
+
+**Adding the Kubernetes repository:**
+
+`sudo nano /etc/apt/sources.list.d/kubernetes.list`
+
+Add this into the empty file:
+
+`deb http://apt.kubernetes.io/ kubernetes-xenial main`
+
+No adding the GPG key to the Pi's:
+
+`curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`
+
+**Now installing the Kubernetes packages:**
+
+`sudo apt update`
+
+`sudo apt install kubeadm kubectl kubelet`
+
+# THE NEXT STEPS WE ONLY DO ON THE MASTER!
 
