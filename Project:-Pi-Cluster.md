@@ -35,7 +35,7 @@ _pi-worker03   192.168.1.178_
 
 `sudo nano /boot/firmware/cmdline.txt`
 
-**add the text: **
+**add the text:**
 
 `cgroup_enable=cpuset cgroup_enable=memory cgroup_memory=1 swapaccount=1`
 
