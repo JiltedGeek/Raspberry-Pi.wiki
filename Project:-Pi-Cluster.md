@@ -72,9 +72,9 @@ remove the # from line to unmark it: #net.ipv4.ip_forward=1
 
 `sudo reboot now`
 
-**ssh back in, but now use the user id:** pi
+ssh back into all the Pi's, but now use the userid: **pi**
 
-**Test that Docker is working with the following command:**
+**Test that Docker is working, by using the these two commands:**
 
 `systemctl status docker`
 
