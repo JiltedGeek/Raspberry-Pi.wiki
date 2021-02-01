@@ -49,6 +49,7 @@ _pi-worker03   192.168.50.13_
 
 `sudo reboot`
 
+ssh back into all the Pi's, but now use the userid: **pi**
 
 **Install Docker:**
 
@@ -73,7 +74,6 @@ remove the # from line to unmark it: #net.ipv4.ip_forward=1
 
 `sudo reboot now`
 
-ssh back into all the Pi's, but now use the userid: **pi**
 
 **Test that Docker is working, by using the these two commands:**
 
