@@ -43,11 +43,12 @@ _pi-worker03   192.168.50.13_
 
 `sudo apt update && sudo apt dist-upgrade -y`
 
-`sudo reboot`
-
 `sudo adduser pi`
 
 `sudo usermod -aG sudo pi`
+
+`sudo reboot`
+
 
 **Install Docker:**
 
