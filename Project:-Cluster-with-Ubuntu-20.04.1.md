@@ -43,13 +43,15 @@ _pi-worker03   192.168.50.13_
 
 `sudo apt update && sudo apt dist-upgrade -y`
 
+**Sit back and relax, this can take a while.**
+
 `sudo adduser pi`
 
 `sudo usermod -aG sudo pi`
 
 `sudo reboot`
 
-ssh back into all the Pi's, but now use the userid: **pi**
+### ssh back into all the Pi's, but now use the userid: **pi**
 
 **Install Docker:**
 
