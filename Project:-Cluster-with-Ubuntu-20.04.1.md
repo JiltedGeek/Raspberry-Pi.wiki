@@ -99,7 +99,7 @@ No adding the GPG key to the Pi's:
 
 `sudo apt update`
 
-`sudo apt install kubeadm kubectl kubelet`
+`sudo apt install kubeadm kubectl kubelet -y`
 
 # THE NEXT STEPS WE ONLY DO ON THE MASTER NODE
 
