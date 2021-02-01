@@ -49,7 +49,7 @@ _pi-worker03   192.168.50.13_
 
 `sudo usermod -aG sudo pi`
 
-`sudo reboot`
+`sudo reboot now`
 
 ### ssh back into all the Pi's, but now use the userid: **pi**
 
