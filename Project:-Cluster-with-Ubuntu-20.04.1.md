@@ -132,5 +132,10 @@ The command looks something like this (with a huge hash number at the end). Add 
 `sudo kubeadm join 192.168.50.10:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
     --discovery-token-ca-cert-hash sha256:`
 
+From the master you can watch the nodes come to life by using this command (CTRL+C to get out again)
+
+`watch kubectl get nodes`
+
+Your Cluster is up and running (if everything went okay of course).
 
 
