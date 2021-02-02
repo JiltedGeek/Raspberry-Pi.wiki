@@ -109,6 +109,28 @@ This also takes a while before it is finished.
 
 Now you will get output that will include the join command, but don not join nodes just yet. Copy the output into a text file on your adminstration machine for later.
 
+It also gave you three other commands to run, namely these:
+
+`mkdir -p $HOME/.kube`
+
+`sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
+
+`sudo chown $(id -u):$(id -g) $HOME/.kube/config`
+
+Now run this command without sudo
+
+`kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml`
+
+Now check if all the pods come inline with this watch command. You can exit out of it by using CTRL+C
+
+`kubectl get pods --all-namespaces`
+
+Now add all the nodes with the command that was provided earlier (that you copied and pasted to a seperate location)
+
+The command looks something like this (with a huge hash number at the end). Add sudo to run as root.
+
+`kubeadm join 192.168.50.10:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
+    --discovery-token-ca-cert-hash sha256:`
 
 
 
