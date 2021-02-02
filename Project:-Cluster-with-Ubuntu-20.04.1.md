@@ -129,7 +129,7 @@ Now add all the nodes with the command that was provided earlier (that you copie
 
 The command looks something like this (with a huge hash number at the end). Add sudo to run as root.
 
-`kubeadm join 192.168.50.10:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
+`sudo kubeadm join 192.168.50.10:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
     --discovery-token-ca-cert-hash sha256:`
 
 
