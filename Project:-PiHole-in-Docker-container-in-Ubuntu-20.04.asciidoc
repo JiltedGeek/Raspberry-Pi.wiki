@@ -81,7 +81,7 @@ Now let us use the yaml file with docker compose
 
 And the command should give you: Starting pihole ... done
 
-Now browse to the url of your Pi in a webbrowser and you should the see PiHole website. Go to the http://ip address/admin and login with the password you put on the yaml file.
+Now browse to the url of your Pi in a webbrowser and you should the see PiHole website. Go to the ip address/admin and login with the password you put on the yaml file.
 
 Change your clients to use the Pi ip address for their DNS server and they will work with PiHole from there on out.
 
