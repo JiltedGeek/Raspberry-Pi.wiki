@@ -24,8 +24,7 @@ Now let's get the yaml file for docker-compose in place.
 and copy/paste this in the empty document.
 
 
-***
-
+----
 version: "3"
 
 # More info at https://github.com/pi-hole/docker-pi-hole/ and https://docs.pi-hole.net/
@@ -41,7 +40,7 @@ services:
       - "443:443/tcp"
     environment:
       TZ: 'Europe/Amsterdam'
-      WEBPASSWORD: 'your password here'
+      WEBPASSWORD: 'Trustno1'
     # Volumes store your data between container upgrades
     volumes:
       - './etc-pihole/:/etc/pihole/'
@@ -52,9 +51,11 @@ services:
       - NET_ADMIN
     restart: unless-stopped
 
-***
+----
 
-Insert the right time zone information at line: **-e TZ="Europe/Amsterdam"**. If you don't know the correct spelling use these commands and copy/paste it.
+Insert the right time zone information at line: **-e TZ="Europe/Amsterdam"**. 
+
+If you don't know the correct spelling use these commands and copy/paste it.
 
 `sudo dpkg-reconfigure tzdata`
 
@@ -64,13 +65,15 @@ Follow the steps shown on the screen.
 
 Which gives you something like this, and you copy the text after Time zone: (without the (CET, stuff).
 
-_Local time: Wed 2021-02-03 18:01:32 CET_
-_Universal time: Wed 2021-02-03 17:01:32 UTC_
-_RTC time: n/a_
-_Time zone: **Europe/Amsterdam** (CET, +0100)_
-_System clock synchronized: yes_
-_NTP service: active_
-_RTC in local TZ: no_ 
+----
+Local time: Wed 2021-02-03 18:01:32 CET_
+Universal time: Wed 2021-02-03 17:01:32 UTC_
+RTC time: n/a_
+Time zone: **Europe/Amsterdam** (CET, +0100)_
+System clock synchronized: yes_
+NTP service: active_
+RTC in local TZ: no_ 
+----
 
 Now let us use the yaml file with docker compose
 
