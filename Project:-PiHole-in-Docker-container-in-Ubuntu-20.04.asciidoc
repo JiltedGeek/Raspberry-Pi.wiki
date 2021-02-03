@@ -85,4 +85,11 @@ Now browse to the url of your Pi in a webbrowser and you should the see PiHole w
 
 Change your clients to use the Pi ip address for their DNS server and they will work with PiHole from there on out.
 
+Password reset:
+
+'sudo docker exec -it pihole bash'
+
+'pihole -a -p'
+
+
 
