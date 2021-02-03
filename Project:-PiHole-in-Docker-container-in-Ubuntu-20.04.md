@@ -13,61 +13,48 @@ Ubuntu has its own local DNS server running. This can conflict with apps like Do
 
 and edit the dns server IP to one on the internet (e.g. 1.1.1.1 HasFlare or Googles 8.8.8.8).
 
-Now let's get the PiHole Docker bash script in place.
+Let's pull the latest docker files for pihole
 
-sudo nano pihole_run.sh
+`docker pull pihole/pihole`
+
+Now let's get the yaml file for docker-compose in place.
+
+`sudo nano docker-compose.yml`
 
 and copy/paste this in the empty document.
 
 
 ***
 
-#!/bin/bash
+version: "3"
 
-# https://github.com/pi-hole/docker-pi-hole/blob/master/README.md
-
-PIHOLE_BASE="${PIHOLE_BASE:-$(pwd)}"
-[[ -d "$PIHOLE_BASE" ]] || mkdir -p "$PIHOLE_BASE" || { echo "Couldn't create storage directory: $PIHOLE_BASE"; exit 1; }
-
-# Note: ServerIP should be replaced with your external ip.
-docker run -d \
-    --name pihole \
-    -p 53:53/tcp -p 53:53/udp \
-    -p 80:80 \
-    -p 443:443 \
-    -e TZ="America/Chicago" \
-    -v "${PIHOLE_BASE}/etc-pihole/:/etc/pihole/" \
-    -v "${PIHOLE_BASE}/etc-dnsmasq.d/:/etc/dnsmasq.d/" \
-    --dns=127.0.0.1 --dns=1.1.1.1 \
-    --restart=unless-stopped \
-    --hostname pi.hole \
-    -e VIRTUAL_HOST="pi.hole" \
-    -e PROXY_LOCATION="pi.hole" \
-    -e ServerIP="127.0.0.1" \
-    pihole/pihole:latest
-
-printf 'Starting up pihole container '
-for i in $(seq 1 20); do
-    if [ "$(docker inspect -f "{{.State.Health.Status}}" pihole)" == "healthy" ] ; then
-        printf ' OK'
-        echo -e "\n$(docker logs pihole 2> /dev/null | grep 'password:') for your pi-hole: https://${IP}/admin/"
-        exit 0
-    else
-        sleep 3
-        printf '.'
-    fi
-
-    if [ $i -eq 20 ] ; then
-        echo -e "\nTimed out waiting for Pi-hole start, consult your container logs for more info (\`docker logs pihole\`)"
-        exit 1
-    fi
-done;
+# More info at https://github.com/pi-hole/docker-pi-hole/ and https://docs.pi-hole.net/
+services:
+  pihole:
+    container_name: pihole
+    image: pihole/pihole:latest
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      - "67:67/udp"
+      - "80:80/tcp"
+      - "443:443/tcp"
+    environment:
+      TZ: 'Europe/Amsterdam'
+      WEBPASSWORD: 'your password here'
+    # Volumes store your data between container upgrades
+    volumes:
+      - './etc-pihole/:/etc/pihole/'
+      - './etc-dnsmasq.d/:/etc/dnsmasq.d/'
+    # Recommended but not required (DHCP needs NET_ADMIN)
+    #   https://github.com/pi-hole/docker-pi-hole#note-on-capabilities
+    cap_add:
+      - NET_ADMIN
+    restart: unless-stopped
 
 ***
 
-Now put your External IP address instead of the 127.0.0.1 Addres in the line that says: _**-e ServerIP="127.0.0.1" \**_
-
-Also insert the right time zone information at line: **-e TZ="Europe/Amsterdam"**. If you don't know the correct spelling use these commands and copy/paste it.
+Insert the right time zone information at line: **-e TZ="Europe/Amsterdam"**. If you don't know the correct spelling use these commands and copy/paste it.
 
 `sudo dpkg-reconfigure tzdata`
 
@@ -84,4 +71,15 @@ _Time zone: **Europe/Amsterdam** (CET, +0100)_
 _System clock synchronized: yes_
 _NTP service: active_
 _RTC in local TZ: no_ 
+
+Now let us use the yaml file with docker compose
+
+`sudo docker-compose up --detach`
+
+And the command should give you: Starting pihole ... done
+
+Now browse to the url of your Pi in a webbrowser and you should the see PiHole website. Go to the http://ip address/admin and login with the password you put on the yaml file.
+
+Change your clients to use the Pi ip address for their DNS server and they will work with PiHole from there on out.
+
 
