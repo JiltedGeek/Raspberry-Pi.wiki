@@ -34,6 +34,8 @@ ssh back into all the Pi's, but now use the userid: pi
 
 **Test that Docker is working, by using the these two commands:**
 
-`systemctl status docker`
+`sudo systemctl status docker`
 
-`docker run hello-world`
+`docker info`
+
+`docker ps`
