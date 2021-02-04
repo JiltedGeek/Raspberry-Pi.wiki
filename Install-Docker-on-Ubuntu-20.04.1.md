@@ -1,7 +1,15 @@
 
 `sudo curl -sSL get.docker.com | sh`
 
-`sudo usermod -aG docker pi`
+To put my user account called pi in the docker group I do the following:
+
+`sudo usermod -aG docker pi'
+
+`sudo gpasswd -a pi docker`
+
+`getent group docker`
+
+Which will give you this back:docker:x:119:pi showing that the user **pi** is in the docker group now.
 
 `sudo nano /etc/docker/daemon.json`
 ----
