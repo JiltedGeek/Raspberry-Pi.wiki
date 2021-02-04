@@ -3,7 +3,7 @@
 
 To put my user account called pi in the docker group I do the following:
 
-`sudo usermod -aG docker pi'
+`sudo usermod -aG docker pi`
 
 `sudo gpasswd -a pi docker`
 
