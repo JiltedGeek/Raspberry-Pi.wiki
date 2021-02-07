@@ -3,6 +3,8 @@
 
 So now that all is updated, we can install Nginx.
 
+### Nginx
+
 `sudo apt install nginx -y`
 
 To check if it is running after install do:
@@ -22,6 +24,8 @@ And the port the webserver is listening on for visitors (**listen [::]:80 defaul
 Feel free to change this.
 
 Now that the webserver is running, we are going to install the database on the same server.
+
+### MariaDB & WordPress
 
 `sudo apt install mariadb-server -y`
 
