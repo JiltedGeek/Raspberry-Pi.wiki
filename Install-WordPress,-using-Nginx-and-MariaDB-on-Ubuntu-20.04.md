@@ -17,9 +17,9 @@ Now let's configure Nginx
 
 `sudo nano /etc/nginx/sites-available/default`
 
-Here you will find the root folder for your website. Default it should be **root /var/www/html;**
+Here you will find the root folder for your website. Default it should be _**root /var/www/html;**_
 
-And the port the webserver is listening on for visitors (**listen [::]:80 default_server;**)
+And the port the webserver is listening on for visitors (_**listen [::]:80 default_server;**_)
 
 Feel free to change this.
 
@@ -49,7 +49,7 @@ Delete the zipped file, because we don't need that anymore.
 
 `sudo rm latest.tar.gz`
 
-And let's make the Nginx user the owner of that new installed Wordpress folder called **wordpress**
+And let's make the Nginx user the owner of that new installed Wordpress folder called _**wordpress**_
 
 `sudo chown -R www-data:www-data wordpress/`
 
