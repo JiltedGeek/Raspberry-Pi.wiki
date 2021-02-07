@@ -45,9 +45,9 @@ Delete the zipped file, because we don't need that anymore.
 
 `sudo rm latest.tar.gz`
 
-And let's make pi the owner of that new installed Wordpress folder called **wordpress**
+And let's make the Nginx user the owner of that new installed Wordpress folder called **wordpress**
 
-`sudo chown -R pi:pi wordpress/`
+`sudo chown -R www-data:www-data wordpress/`
 
 Now that is done, we need to tell Nginx that new visitors need to be routed to the wordpress folder. We will make a wordpress configuration file.
 
@@ -90,7 +90,36 @@ Oh and we need to clean up that default file in here aswell.
 
 To enable all we have done we reload Nginx.
 
-sudo systemctl reload nginx
+`sudo systemctl reload nginx`
+
+If you browse to the server IP in your favorite webbrowser, you should see Wordpress. It is asking for database stuff. We are going to prepare that now.
+
+We installed mariaDB and that is a MySQL flavour. So we can use this:
+
+`sudo mysql`
+
+You now are presented with an SQL prompt. And can giove the next few commands.
+
+    create database wordpress default character set utf8 collate utf8_unicode_ci;
+
+    create user 'WPadmin'@'localhost' identified by 'password';
+
+    grant all privileges on wordpress.* TO 'WPadmin'@'localhost';
+
+    flush privileges;
+
+    exit
+
+
+Now go into the website and fill out the database info on the screen. Use the username and so on, you used to create the database in mySQL.
+
+Submit. And install. And enter the name you want to gove your website and so on.
+
+Now log on to the Wordpress site using the user and password you just created in Wordpress.
+
+Your Wordpress website is available and ready to receive plug ins, themes, content.
+
+
 
 
 
