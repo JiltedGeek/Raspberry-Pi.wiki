@@ -102,18 +102,19 @@ We installed mariaDB and that is a MySQL flavour. So we can use this:
 
 `sudo mysql`
 
-You now are presented with an SQL prompt. And can giove the next few commands.
+You now are presented with an SQL prompt. And can give the next set of commands.
 
     create database wordpress default character set utf8 collate utf8_unicode_ci;
 
     create user 'WPadmin'@'localhost' identified by 'password';
 
-    grant all privileges on wordpress.* TO 'WPadmin'@'localhost';
+    grant all privileges on wordpress.* TO 'username'@'localhost';
 
     flush privileges;
 
     exit
 
+Be sure to change username and password to your own liking. Because MariaDB is installed on the same server we can leave localhost be.
 
 Now go into the website and fill out the database info on the screen. Use the username and so on, you used to create the database in mySQL.
 
