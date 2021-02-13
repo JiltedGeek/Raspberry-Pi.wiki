@@ -95,7 +95,7 @@ Add this into the empty file:
 
 `deb http://apt.kubernetes.io/ kubernetes-xenial main`
 
-No adding the GPG key to the Pi's:
+Now we will be adding the GPG key to the Pi's:
 
 `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`
 
