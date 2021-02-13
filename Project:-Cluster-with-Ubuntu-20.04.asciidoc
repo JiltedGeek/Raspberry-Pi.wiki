@@ -127,7 +127,9 @@ Now run this command without sudo
 
 Now check if all the pods come inline with this watch command. You can exit out of it by using CTRL+C
 
-`kubectl get pods --all-namespaces`
+`watch kubectl get pods --all-namespaces`
+
+CTRL+C to get out of watch again
 
 Now add all the nodes with the command that was provided earlier (that you copied and pasted to a seperate location)
 
