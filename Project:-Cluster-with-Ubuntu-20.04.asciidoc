@@ -18,10 +18,10 @@ My Pi's are configured like this at the end:
 
 ----
 
-pi-master     192.168.50.10
-pi worker01   192.168.50.11
-pi-worker02   192.168.50.12
-pi-worker03   192.168.50.13
+pi120-master01   192.168.50.120
+pi121-worker01   192.168.50.121
+pi122-worker02   192.168.50.122
+pi123-worker03   192.168.50.123
 
 ----
 
@@ -135,7 +135,7 @@ Now add all the nodes with the command that was provided earlier (that you copie
 
 The command looks something like this (with a huge hash number at the end). Add sudo to run as root.
 
-`sudo kubeadm join 192.168.50.10:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
+`sudo kubeadm join 192.168.50.120:6443 --token 9soqrf.7r20ki7ewzwhawb8 \
     --discovery-token-ca-cert-hash sha256:`
 
 From the master you can watch the nodes come to life by using this command (CTRL+C to get out again)
