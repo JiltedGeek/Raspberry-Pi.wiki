@@ -31,8 +31,6 @@ pi123-worker03   192.168.50.123
 
 `sudo nano /etc/hostname`
 
-`sudo reboot now`
-
 `sudo nano /boot/firmware/cmdline.txt`
 
 **add the text:**
