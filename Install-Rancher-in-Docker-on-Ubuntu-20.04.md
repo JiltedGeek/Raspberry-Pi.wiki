@@ -11,5 +11,5 @@ Substitute the <CONTAINER_ID> with the actual container ID, and watch Rancher be
 
 `sudo docker logs -f <CONTAINER_ID>`
 
-I run a webbrowser next to my terminal window with http://ip address:8080 to see the website come up when install is done.
+I run a webbrowser next to my terminal window with http://ip-address:8080 to see the website come up when install is done.
 
