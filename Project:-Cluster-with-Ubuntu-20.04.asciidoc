@@ -45,7 +45,7 @@ If you get errors regarding memory try this instead:
 
 **Continue with these commands:**
 
-`sudo apt update && sudo apt dist-upgrade -y`
+`sudo apt update && sudo apt upgrade -y && sudo apt clean && sudo apt autoclean && sudo apt autoremove -y && clear`
 
 **Sit back and relax, this can take a while.**
 
