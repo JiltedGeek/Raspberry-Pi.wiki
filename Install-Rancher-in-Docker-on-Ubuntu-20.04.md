@@ -1,5 +1,5 @@
 
-Use Ubuntu 20.04 on a AMD64 Virtual host. This does not work on a Raspberry Pi.
+Use Ubuntu 20.04 on a AMD64 Virtual host. **This does not work on a Raspberry Pi**.
 
 `sudo docker run -d --restart=unless-stopped -p 8080:8080 rancher/server`
 
