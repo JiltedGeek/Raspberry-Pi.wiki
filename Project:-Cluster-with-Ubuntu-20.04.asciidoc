@@ -115,7 +115,7 @@ If you get an error about memory (when using an older Pi for instance) use this 
 
 `sudo kubeadm init --pod-network-cidr=10.244.0.0/16 --ignore-preflight-errors=MEM`
 
-Now you will get output that will include the join command, but do not join nodes just yet. ### Copy the output into a text file on your adminstration machine for later.
+Now you will get output that will include the join command, but do not join nodes just yet. **Copy the output into a text file on your adminstration machine for later**.
 
 It also gave you three other commands to run, namely these:
 
