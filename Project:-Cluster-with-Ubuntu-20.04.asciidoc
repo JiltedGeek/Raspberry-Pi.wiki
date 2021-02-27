@@ -129,7 +129,7 @@ Now run this command without sudo
 
 `kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml`
 
-Now check if all the pods come inline with this watch command. You can exit out of it by using CTRL+C
+Now check if all the pods come online with this watch command. You can exit out of it by using CTRL+C
 
 `watch kubectl get pods --all-namespaces`
 
