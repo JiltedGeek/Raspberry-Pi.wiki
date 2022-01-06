@@ -13,3 +13,5 @@ The next step is optional and is only needed if your Pi isn’t brand new to sta
 **`sudo rpi-update`**
 
 When this is finished be sure to reboot again, so that the new firmware is active and your Pi feels brand new.
+
+**`sudo reboot now`**
