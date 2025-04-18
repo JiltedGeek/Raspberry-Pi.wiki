@@ -34,7 +34,7 @@ In a webbrowser type:
 http://<ip-of-your-Pi-you-got-in-the-previous-command-hostname-I>
 ```
 
-```
+
 _Default username:_ **admin** _password:_ **openmediavault**
-```
+
 
