@@ -22,6 +22,7 @@ To get the IP address of your Pi read the resulta fro this command: You will nee
 sudo hostname -I
 ```
 
+Write down the IP of you Pi.
 
 ```
 sudo reboot now
