@@ -16,8 +16,20 @@ sudo reboot now
 wget -O - https://raw.githubusercontent.com/OpenMediaVault-Plugin-Developers/installScript/master/install | sudo bash
 ```
 
+To get the IP address of your Pi read the resulta fro this command: You will need the IP to connect via a webbrowser after the next reboot.
+
+```
+sudo hostname -I
+```
+
+
 ```
 sudo reboot now
 ```
 
+In a webbrowser type:
+
+```
+http://<ip-of-your-Pi-you-got-in-the-previous-command-hostname-I>
+```
 
