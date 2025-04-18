@@ -35,6 +35,6 @@ http://<ip-of-your-Pi-you-got-in-the-previous-command-hostname-I>
 ```
 
 ```
-Default username: admin password: openmediavault
+_Default username:_ **admin** _password:_ **openmediavault**
 ```
 
