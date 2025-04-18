@@ -1,3 +1,5 @@
+First install Raspberry Pi OS Lite. Than give the following commands in this order.
+
 ```
 sudo apt update && apt upgrade -y
 ```
