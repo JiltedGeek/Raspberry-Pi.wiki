@@ -19,7 +19,7 @@ wget -O - https://raw.githubusercontent.com/OpenMediaVault-Plugin-Developers/ins
 To get the IP address of your Pi read the resulta fro this command: You will need the IP to connect via a webbrowser after the next reboot.
 
 ```
-sudo hostname -I
+sudo hostname -i
 ```
 
 Write down the IP of you Pi.
