@@ -10,37 +10,37 @@ Add to bottom of /boot/firmware/config.txt
 dtparam=pciex1
 ```
 
-Note: You could also just add the following (it is an alias to the above line)`
+Note: You could also just add the following (it is an alias to the above line)
 
 ```
 dtparam=nvme
 ```
 
-Optionally, you can control the PCIe lane speed using this parameter`
+Optionally, you can control the PCIe lane speed using this parameter
 
 ```
-dtparam=pciex1_gen=3`
+dtparam=pciex1_gen=3
 ```
 
 
 
 **BOOTORDER**
 
-Edit the EEPROM on the Raspberry Pi 5.`
+Edit the EEPROM on the Raspberry Pi 5.
 
 ```
-sudo rpi-eeprom-config --edit`
+sudo rpi-eeprom-config --edit
 ```
 
-Change the BOOT_ORDER line to the following:`
+Change the BOOT_ORDER line to the following:
 
 ```
-BOOT_ORDER=0xf416`
+BOOT_ORDER=0xf416
 ```
 
-Add the following line if using a non-HAT+ adapter:`
+Add the following line if using a non-HAT+ adapter:
 
 ```
-PCIE_PROBE=1`
+PCIE_PROBE=1
 ```
 
