@@ -1,6 +1,10 @@
 **PCIE CONFIG**
 
-Add to bottom of /boot/firmware/config.txt`
+```
+sudo nano /boot/firmware/config.txt
+```
+
+Add to bottom of /boot/firmware/config.txt
 
 ```
 dtparam=pciex1
