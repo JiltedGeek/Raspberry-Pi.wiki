@@ -10,7 +10,7 @@ Add to bottom of /boot/firmware/config.txt
 
 ```
 dtparam=nvme
-dtparam=pciex1_gen=3
+dtparam=pciex1_gen=2
 ```
 
 
@@ -27,11 +27,6 @@ Change the BOOT_ORDER line to the following:
 
 ```
 BOOT_ORDER=0xf416
-```
-
-Add the following line if using a non-HAT+ adapter:
-
-```
 PCIE_PROBE=1
 ```
 
