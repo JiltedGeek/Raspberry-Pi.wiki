@@ -6,19 +6,10 @@ sudo nano /boot/firmware/config.txt
 
 Add to bottom of /boot/firmware/config.txt
 
-```
-dtparam=pciex1
-```
 
-Note: You could also just add the following (it is an alias to the above line)
 
 ```
 dtparam=nvme
-```
-
-Optionally, you can control the PCIe lane speed using this parameter
-
-```
 dtparam=pciex1_gen=3
 ```
 
