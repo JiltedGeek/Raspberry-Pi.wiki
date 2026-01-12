@@ -8,6 +8,7 @@ o create a partition:
 * At the DISKPART prompt, type **CLEAN ALL** 
 * At the DISKPART prompt, type **EXIT**
 
+
 MacOS
 
 o In terminal use commands:
