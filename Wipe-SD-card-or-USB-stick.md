@@ -13,7 +13,7 @@ MacOS
 
 o In terminal use commands:
 
-* type: **diskutil list** (Note the drive number you wish to manipulate)
+* type: **diskutil list** (Note the drive number you wish to manipulate, example /dev/diskXXXX )
 * type: **diskutil unmountDisk force /dev/diskXXXX** (This unmounts the disk to clean)
 * type **diskutil eraseDisk free EMPTY /dev/diskXXXX** (This erases the disk to clean)
 
